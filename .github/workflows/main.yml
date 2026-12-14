@@ -9,6 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -q localizador-gps.zip
+      - run: echo '[hidden]{display:none!important}' >> localizador/src/style.css
       - run: |
           if [ -f firebase-config.js ]; then
             cp firebase-config.js localizador/src/firebase-config.js
